@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -1764,6 +1764,19 @@ wheels = [
 ]
 
 [[package]]
+name = "microsoft-copilot-sdk"
+version = "2.0.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "python-dateutil" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cf/38/ca9acee4fbe47fcf355a472d485c1787bf966737478761fd9bdfc790ea7c/microsoft_copilot_sdk-2.0.4-py3-none-any.whl", hash = "sha256:935e5b064810a9b1b79686bf1c124badc47013e1550663d90d1f66f916391afb", size = 1304160, upload-time = "2026-11-27T13:16:40.394Z" },
+]
+
+[[package]]
 name = "narwhals"
 version = "2.26.0"
 source = { registry = "https://pypi.org/simple" }
@@ -3452,6 +3465,7 @@ dependencies = [
     { name = "langfuse" },
     { name = "langgraph-checkpoint-postgres" },
     { name = "mangum" },
+    { name = "microsoft-copilot-sdk" },
     { name = "nbformat" },
     { name = "ollama" },
     { name = "openai" },
@@ -3499,6 +3513,7 @@ requires-dist = [
     { name = "langfuse", specifier = ">=4.16.0" },
     { name = "langgraph-checkpoint-postgres", specifier = ">=3.1.2" },
     { name = "mangum", specifier = ">=0.22.0" },
+    { name = "microsoft-copilot-sdk", specifier = ">=2.0.4" },
     { name = "nbformat", specifier = ">=5.11.1" },
     { name = "ollama", specifier = ">=0.6.2" },
     { name = "openai", specifier = ">=3.19.2" },
